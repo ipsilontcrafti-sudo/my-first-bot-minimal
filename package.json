@@ -1,0 +1,14 @@
+{
+  "name": "my-first-bot-minimal",
+  "version": "1.0.0",
+  "description": "Мінімальний Telegram-бот на Telegraf з однією командою /start",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "telegraf": "^4.16.3"
+  }
+}
+
